@@ -1,33 +1,34 @@
-# NAME: Porn
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:46
-# DOMAIN-SUFFIX: 
-# TOTAL: 
+# NAME: AV & Media Custom
+# UPDATED: 2026-12-05
 DOMAIN-SUFFIX,mvdc.top
 DOMAIN-SUFFIX,exhentai.org
 DOMAIN-SUFFIX,e-hentai.org
 DOMAIN-SUFFIX,hitomi.la
 DOMAIN-SUFFIX,18comic.vip
 DOMAIN-SUFFIX,jm18c-tcb.cc
+DOMAIN-SUFFIX,jm-uu.cc
+DOMAIN-SUFFIX,jmcomictt.site
 DOMAIN-SUFFIX,cdnbea.net
 DOMAIN-SUFFIX,cdnbea.club
+DOMAIN-SUFFIX,cdnzack.cc
+DOMAIN-SUFFIX,cdnhth.cc
+DOMAIN-SUFFIX,cdnhth.net
+DOMAIN-SUFFIX,img.doppiocdn.com
 DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,mgstage.com
 DOMAIN-SUFFIX,javbus.com
 DOMAIN-SUFFIX,missav.com
-DOMAIN-SUFFIX,client-rapi-missav.recombee.com
 DOMAIN-SUFFIX,missav.ai
 DOMAIN-SUFFIX,missav.ws
+DOMAIN-SUFFIX,client-rapi-missav.recombee.com
 DOMAIN-SUFFIX,airav.wiki
 DOMAIN-SUFFIX,airav.io
 DOMAIN-SUFFIX,airav.cc
 DOMAIN-SUFFIX,nightskyairav.work
 DOMAIN-SUFFIX,xcili.net
 DOMAIN-SUFFIX,1cili.com
-DOMAIN-SUFFIX,CiLi.st
-DOMAIN-SUFFIX,mgstage.com
+DOMAIN-SUFFIX,cili.st
 DOMAIN-SUFFIX,avsox.click
-DOMAIN-SUFFIX,tw.jav321.com
 DOMAIN-SUFFIX,jav321.com
 DOMAIN-SUFFIX,madou.tv
 DOMAIN-SUFFIX,javday.app
@@ -35,36 +36,24 @@ DOMAIN-SUFFIX,javmenu.com
 DOMAIN-SUFFIX,javlibraryav.com
 DOMAIN-SUFFIX,javdb.com
 DOMAIN-SUFFIX,iqqtv.net
-DOMAIN-SUFFIX,theporndb.net
-DOMAIN-SUFFIX,avbase.net
-DOMAIN-SUFFIX,hdsex.cc
-DOMAIN-SUFFIX,www.hdsex.cc
-DOMAIN-SUFFIX,fc2ppvdb.com
-DOMAIN-SUFFIX,hotav.club
-DOMAIN-SUFFIX,2nine.net
-DOMAIN-SUFFIX,hdsex.asia
 DOMAIN-SUFFIX,iqq2.xyz
 DOMAIN-SUFFIX,iqq5.xyz
 DOMAIN-SUFFIX,iqqvdo1.space
+DOMAIN-SUFFIX,theporndb.net
+DOMAIN-SUFFIX,avbase.net
+DOMAIN-SUFFIX,fc2ppvdb.com
+DOMAIN-SUFFIX,hdsex.cc
+DOMAIN-SUFFIX,hdsex.asia
+DOMAIN-SUFFIX,hotav.club
+DOMAIN-SUFFIX,hotav.biz
+DOMAIN-SUFFIX,2nine.net
 DOMAIN-SUFFIX,xxx18.org
 DOMAIN-SUFFIX,xxx18.cc
 DOMAIN-SUFFIX,av999.club
-DOMAIN-SUFFIX,1768av.club
 DOMAIN-SUFFIX,av999.tv
+DOMAIN-SUFFIX,1768av.club
 DOMAIN-SUFFIX,avno1.cc
 DOMAIN-SUFFIX,avno1.club
 DOMAIN-SUFFIX,fourhoi.com
-DOMAIN-SUFFIX,hotav.biz
-DOMAIN-SUFFIX,hdsex.cc
-DOMAIN-SUFFIX,www.hdsex.cc
-DOMAIN-SUFFIX,hdsex.asia
-DOMAIN-SUFFIX,www.hdsex.asia
-DOMAIN-SUFFIX,assets.fanart.tv
-DOMAIN-SUFFIX,webservice.fanart.tv
-DOMAIN-SUFFIX,fanart.tv
 DOMAIN-SUFFIX,fmtu.sl2025p.com
-DOMAIN-SUFFIX,jm-uu.cc
-DOMAIN-SUFFIX,jmcomictt.site
-DOMAIN-SUFFIX,cdnzack.cc
-DOMAIN-SUFFIX,cdnhth.cc
-DOMAIN-SUFFIX,cdnhth.net
+DOMAIN-SUFFIX,fanart.tv
